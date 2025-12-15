@@ -1,16 +1,3 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/WABJkdB4)
-# Zadanie: Regulowany rynek
-
-| Termin oddania | Punkty     |
-|----------------|:-----------|
-| 14.12.2024  23:00   |    15      |
-
---- 
-Przekroczenie terminu o **n** zajęć wiąże się z karą:
-- punkty uzyskanie za realizację zadania są dzielone przez **2<sup>n</sup>**.
-
---- 
-
 Napisz program, który będzie modelował następującą sytuację rynkową.
 
 - **Sprzedawcy** posiadają ograniczoną liczbę produktów w jednostce czasu, które oferują na wolnym rynku po cenach, które zależą od:
@@ -48,3 +35,5 @@ Dla uproszczenia implementacji można rozważyć implementację opartą na turac
 
 ### Uwaga 3
 Zaimplementowany model powinien być stabilny i odporny na zakłócenia. Zaimplementować odpowiednie testy dotyczące stabilizacji systemu i jego odporności na zakłócenia.
+
+## Zadanie zostało wykonane na potrzeby laboratoriów na Uniwersytecie Gdańskim
